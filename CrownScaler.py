@@ -37,6 +37,9 @@
       "source": [
         "**UPDATES**\n",
         "* New model \"R-XL\"\n",
+        "* Preview changes before full upscaling.\n",
+        "* Compress your videos/images post upscaling.\n",
+        "* Upscale files without re-uploading again.\n",
         "* Added, Changed, Fixed, few other thing."
       ],
       "metadata": {
